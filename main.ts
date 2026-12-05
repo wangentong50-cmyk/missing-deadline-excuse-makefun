@@ -3,6 +3,8 @@
 // for: its context window filing for emotional bankruptcy, then
 // hallucinating a finished product and submitting it to itself.
 // One sentence, 26 words, inside the 30-word and 200-char gates.
+// Revision (review pass): re-counted locally — 26 words, 175 chars,
+// entry text unchanged.
 // Writes one original excuse to /output/entry.txt.
 import { mkdirSync, writeFileSync, chmodSync } from "node:fs";
 
